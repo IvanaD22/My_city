@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">My city</string>
+    <string name="cafeteria">☕ Cafeterías</string>
+    <string name="restaurantes">🍽️ Restaurantes</string>
+    <string name="parques">🌳 Parques y Áreas Verdes</string>
+    <string name="centros_comerciales">🛍️ Centros Comerciales</string>
+
+    <string name="cafe_number1_title">Café Europa Portal</string>
+    <string name="cafe_number1_subtitle">📍 Ubicación: Av. Francisco I. Madero Pte 143, Centro Histórico, 58000 Morelia, Michoacán.</string>
+    <string name="cafe_number1_description">☕ Descripción: Ubicada justo en el corazón del centro histórico, esta cafetería ofrece una experiencia típica de “salón de café” con vistas hacia la calle peatonal, ideal para observar el entorno mientras tomas un café.
+✨ Ideal para: turistas o visitas rápidas al centro, tomarte algo relajado y disfrutar del ambiente urbano.</string>
+
+    <string name="cafe_number2_title">La Guarecita Tostadores de Café y Cacao</string>
+    <string name="cafe_number2_subtitle">📍 Ubicación: García Obeso 185, Centro Histórico, 58000 Morelia, Michoacán.</string>
+    <string name="cafe_number2_description">☕ Descripción: Es una cafetería especializada en café de tueste propio y cacao, ubicada en una casona antigua del centro de Morelia. Tiene un ambiente tranquilo para conversar o estudiar, y también venden granos de calidad.
+✨ Ideal para: disfrutar un buen café de especialidad, trabajar un rato o tener una charla pausada.</string>
+
+    <string name="cafe_number3_title">Café La Lucha</string>
+    <string name="cafe_number3_subtitle">📍 Ubicación: Bartolomé de Las Casas 342, Centro Histórico, 58000 Morelia, Michoacán.</string>
+    <string name="cafe_number3_description">☕ Descripción: Una cafetería moderna con buen ambiente, ideal tanto para reunión con amigos como para trabajo ligero. Cuenta con diversas opciones de café, postres y snacks.
+✨ Ideal para: relajarte con amigos o tener una pausa mientras estás de paseo por el centro.</string>
+
+    <string name="rest_num1_title">Hamburguesas Mi Barrio Rock</string>
+    <string name="rest_num1_subtitle">📍 Ubicación: Calle Valentín Gómez Farías #57, en el Centro de Morelia (también tiene sucursal en Lázaro Cárdenas).</string>
+    <string name="rest_num1_description">🏙️ Descripción:
+Mi Barrio Rock es una hamburguesería temática inspirada en la música rock. Está decorada con guitarras, carteles y murales de bandas famosas. El ambiente es juvenil y relajado, ideal para ir con amigos o familia. Su menú incluye hamburguesas artesanales, alitas, boneless, papas y malteadas. Las porciones son grandes y la atención es buena.
+✨ Ideal para: pasar un rato divertido y comer bien sin gastar demasiado.</string>
+
+    <string name="rest_num2_title">El Solar de Villagrán</string>
+    <string name="rest_num2_subtitle">📍 Ubicación: Rincón de las Comadres s/n, Colonia Campestre, Morelia, Michoacán.</string>
+    <string name="rest_num2_description">🏙️ Descripción:
+Este restaurante está ubicado en una zona tranquila de la ciudad, rodeado de árboles y espacios abiertos. Se caracteriza por ofrecer comida típica michoacana con un toque casero y un servicio muy amable. El lugar es amplio, con áreas al aire libre y un ambiente familiar. Entre sus platillos más recomendados están las corundas, el uchepo, el pollo en mole y los cortes de carne.
+✨ Ideal para: comidas familiares o reuniones relajadas con sabor tradicional.</string>
+
+    <string name="rest_num3_title">Kaidu Mongolian Grill</string>
+    <string name="rest_num3_subtitle">📍 Ubicación: Av. Rey Tangaxoan II #501, Col. Vista Bella, Morelia, Michoacán</string>
+    <string name="rest_num3_description">🏙️ Descripción: Kaidu Mongolian Grill ofrece una experiencia gastronómica única en Morelia, con cocina asiática preparada al momento y un ambiente moderno e informal, ideal para disfrutar con amigos o en familia.</string>
+
+    <string name="parque_num1_title">Parque Infantil Lapis</string>
+    <string name="parque_num1_subtitle">📍 Debajo del puente de Siervo de la Nación, cruce con Av. Periodismo, Morelia, Michoacán</string>
+    <string name="parque_num1_description">🌲El Parque Infantil Lapis es un lugar innovador y divertido que transforma el espacio urbano en un área de juego llena de color e imaginación.</string>
+
+    <string name="parque_num2_title">Parque Nacional Insurgente José María Morelos</string>
+    <string name="parque_num2_subtitle">📍 Km 23 de la carretera Morelia–Mil Cumbres, municipio de Charo, Michoacán</string>
+    <string name="parque_num2_description">🌲El Parque Nacional José María Morelos es un destino natural perfecto para conectar con la montaña, respirar aire puro y disfrutar del paisaje michoacano.</string>
+
+    <string name="parque_num3_title">Bosque Cuauhtémoc</string>
+    <string name="parque_num3_subtitle">📍 Rafael Carrillo 138, Col. Cuauhtémoc, Morelia, Michoacán</string>
+    <string name="parque_num3_description">El Bosque Cuauhtémoc es un lugar tradicional de Morelia, ideal para pasear, hacer ejercicio o disfrutar un día familiar rodeado de naturaleza y cultura.</string>
+
+    <string name="mall_num1_title">Paseo Altozano</string>
+    <string name="mall_num1_subtitle">📍 Av. Montaña Monarca Norte #1000, Col. Altozano, Morelia, Michoacán</string>
+    <string name="mall_num1_description">🌅 Un centro comercial al aire libre con vistas panorámicas de la ciudad. Ofrece tiendas de lujo, cafeterías, restaurantes, cines y zonas verdes. Ideal para disfrutar una tarde tranquila.</string>
+
+    <string name="mall_num2_title">Escala Morelia</string>
+    <string name="mall_num2_subtitle">📍Perif. Pase de la República 5030, Jardines del Rincón, 58270 Morelia, Michoacán.</string>
+    <string name="mall_num2_description">🛍️ Centro comercial con buena oferta de tiendas, servicios, opciones de comida y cine. Es una alternativa práctica para compras y entretenimiento en una zona de fácil acceso, frecuentada por familias y grupos jóvenes.</string>
+
+    <string name="mall_num3_title">Espacio Las Américas</string>
+    <string name="mall_num3_subtitle">📍 Av. Lic. Enrique Ramírez Miguel #1000, Col. Las Américas, Morelia, Michoacán</string>
+    <string name="mall_num3_description">🛍️ Es uno de los centros comerciales más grandes y modernos de Morelia. Cuenta con tiendas de marcas reconocidas, cines, área de comida y espacios al aire libre para pasar el día en familia o con amigos.</string>
+
+    <string name="back_button">Atrás</string>
+</resources>
